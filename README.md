@@ -1,7 +1,3 @@
-## The source code has been made available.
-
-------
-
 ## Requirements
 
 - python==3.10.14
@@ -36,5 +32,3 @@ We compare our proposed DRCFMVC with 10 state-of-the-art multi-view clustering m
 - DDMvC: [Deep discriminative multi-view clustering](https://github.com/chenzhe207/DDMvC)
 - SSLNMVC: [Self-supervised semantic soft label learning network for deep multi-view clustering](https://github.com/shayeyty/SSLNMVC)
 - DDMVC: [Deep multi-view clustering with diverse and discriminative feature learning](https://github.com/xujunpeng832/DDMVC)
-
-------
